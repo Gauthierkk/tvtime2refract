@@ -131,8 +131,8 @@ def convert_series(gdpr_dir):
 
 
 def main():
-    gdpr_dir = Path(sys.argv[1] if len(sys.argv) > 1 else "local/tvtime-gdpr-export")
-    out_dir = Path(sys.argv[2] if len(sys.argv) > 2 else "output")
+    gdpr_dir = Path(sys.argv[1] if len(sys.argv) > 1 else "tv-time-export")
+    out_dir = Path(sys.argv[2] if len(sys.argv) > 2 else "refract-import")
     out_dir.mkdir(parents=True, exist_ok=True)
 
     today = date.today().isoformat()

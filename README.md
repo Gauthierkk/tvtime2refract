@@ -4,15 +4,13 @@ Convert a [TV Time](https://www.tvtime.com/) GDPR data export into the refract e
 
 ## Usage
 
-Request your data export from TV Time (GDPR request), unpack the CSVs, then:
+Request your data export from TV Time at https://gdpr.tvtime.com/gdpr/self-service, unpack the CSVs into `tv-time-export/`, then:
 
 ```sh
-python3 convert.py local/tvtime-gdpr-export local/output
+python3 convert.py
 ```
 
-Arguments are optional (defaults shown above). No dependencies beyond the Python 3 standard library.
-
-This produces `tvtime-movies-<date>.json` and `tvtime-series-<date>.json` in the output directory.
+This produces `tvtime-movies-<date>.json` and `tvtime-series-<date>.json` in `refract-import/`. Input and output directories can also be passed explicitly: `python3 convert.py <gdpr_dir> <output_dir>`. No dependencies beyond the Python 3 standard library.
 
 ## What gets converted
 
