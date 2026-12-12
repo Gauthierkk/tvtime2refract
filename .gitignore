@@ -1,3 +1,8 @@
 local/
-.DS_store
+# Personal TV Time data lives in these folders. Keep only the READMEs in git.
+tv-time-export/*
+!tv-time-export/README.md
+refract-import/*
+!refract-import/README.md
+.DS_Store
 __pycache__/
